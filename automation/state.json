@@ -1,10 +1,10 @@
 {
-    "current_day": 73,
-    "total_projects": 73,
-    "last_run_date": "2026-12-14T09:09:03.128911",
+    "current_day": 74,
+    "total_projects": 74,
+    "last_run_date": "2026-12-15T02:25:39.972780",
     "domain_counts": {
         "Data Science": 13,
-        "Data Analytics": 12,
+        "Data Analytics": 13,
         "Machine Learning": 12,
         "Deep Learning": 12,
         "Natural Language Processing": 12,
@@ -1124,6 +1124,21 @@
             ],
             "created_at": "2026-12-14T09:09:03.128921",
             "repo_url": "https://github.com/abhishektotre/ds-specialized-ds-model-run73"
+        },
+        {
+            "day": 74,
+            "title": "Digital Marketing Multi-Touch Attribution Modeling (Advanced Iteration 4)",
+            "domain": "Data Analytics",
+            "folder": "projects/Day_074_DA_Marketing_Multi_Touch_Attribution_v4",
+            "skills": [
+                "Data Analytics",
+                "Predictive Analytics",
+                "Machine Learning",
+                "Data Pipeline",
+                "Python"
+            ],
+            "created_at": "2026-12-15T02:25:39.972790",
+            "repo_url": "https://github.com/abhishektotre/da-marketing-multi-touch-attribution-v4"
         }
     ]
 }

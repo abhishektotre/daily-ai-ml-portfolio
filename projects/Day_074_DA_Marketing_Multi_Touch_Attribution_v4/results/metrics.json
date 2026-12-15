@@ -1,0 +1,6 @@
+{
+    "accuracy": 0.958,
+    "f1_score": 0.9781,
+    "roc_auc": 0.9376,
+    "samples_evaluated": 500
+}
