@@ -1,11 +1,11 @@
 {
-    "current_day": 74,
-    "total_projects": 74,
-    "last_run_date": "2026-12-15T02:25:39.972780",
+    "current_day": 75,
+    "total_projects": 75,
+    "last_run_date": "2026-12-16T00:16:53.020745",
     "domain_counts": {
         "Data Science": 13,
         "Data Analytics": 13,
-        "Machine Learning": 12,
+        "Machine Learning": 13,
         "Deep Learning": 12,
         "Natural Language Processing": 12,
         "Artificial Intelligence": 12
@@ -1139,6 +1139,21 @@
             ],
             "created_at": "2026-12-15T02:25:39.972790",
             "repo_url": "https://github.com/abhishektotre/da-marketing-multi-touch-attribution-v4"
+        },
+        {
+            "day": 75,
+            "title": "Industrial IoT Equipment Failure & Remaining Useful Life (Advanced Iteration 4)",
+            "domain": "Machine Learning",
+            "folder": "projects/Day_075_ML_Industrial_IoT_Predictive_Maintenance_v4",
+            "skills": [
+                "Machine Learning",
+                "Predictive Analytics",
+                "Machine Learning",
+                "Data Pipeline",
+                "Python"
+            ],
+            "created_at": "2026-12-16T00:16:53.020759",
+            "repo_url": "https://github.com/abhishektotre/ml-industrial-iot-predictive-maintenance-v4"
         }
     ]
 }
