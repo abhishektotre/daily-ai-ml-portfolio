@@ -1,7 +1,7 @@
 # 🧠 Daily AI, ML, Data Science & Analytics Portfolio
 
-[![Total Projects](https://img.shields.io/badge/Total%20Projects-86-blueviolet?style=for-the-badge&logo=github)](projects/)
-[![Current Streak](https://img.shields.io/badge/Daily%20Streak-86%20Days-orange?style=for-the-badge&logo=fire)](projects/)
+[![Total Projects](https://img.shields.io/badge/Total%20Projects-87-blueviolet?style=for-the-badge&logo=github)](projects/)
+[![Current Streak](https://img.shields.io/badge/Daily%20Streak-87%20Days-orange?style=for-the-badge&logo=fire)](projects/)
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python)](https://python.org)
 [![Daily Automation](https://img.shields.io/badge/Automation-Active%20%28GitHub%20Actions%29-brightgreen?style=for-the-badge&logo=githubactions)](.github/workflows/daily-project.yml)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge)](LICENSE)
@@ -14,7 +14,7 @@
 
 | ![Data Science](https://img.shields.io/badge/Data%20Science-blue) | **15** projects |
 | ![Data Analytics](https://img.shields.io/badge/Data%20Analytics-green) | **15** projects |
-| ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-orange) | **14** projects |
+| ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-orange) | **15** projects |
 | ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-red) | **14** projects |
 | ![Natural Language Processing](https://img.shields.io/badge/NLP-purple) | **14** projects |
 | ![Artificial Intelligence](https://img.shields.io/badge/AI%20%26%20Agents-yellow) | **14** projects |
@@ -25,6 +25,7 @@
 
 | Day | Domain | Project & Architecture | Core Tools / Techniques | Status |
 | :---: | :---: | :--- | :--- | :---: |
+| **Day 087** | ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-orange) | [Automotive Residual Value Depreciation Engine (Advanced Iteration 4)](projects/Day_087_ML_Vehicle_Residual_Value_Gradient_Boosting_v4) | `Machine Learning`, `Predictive Analytics`, `Machine Learning` | ✅ Completed |
 | **Day 086** | ![Data Analytics](https://img.shields.io/badge/Data%20Analytics-green) | [Market Basket Affinity & Association Rule Mining (Advanced Iteration 4)](projects/Day_086_DA_Retail_Basket_Association_Rules_v4) | `Data Analytics`, `Predictive Analytics`, `Machine Learning` | ✅ Completed |
 | **Day 085** | ![Data Science](https://img.shields.io/badge/Data%20Science-blue) | [Data Science Specialized Advanced Analytics Architecture](projects/Day_085_DS_Specialized_DS_Model_Run85) | `Data Science`, `Predictive Analytics`, `Machine Learning` | ✅ Completed |
 | **Day 084** | ![Artificial Intelligence](https://img.shields.io/badge/AI%20%26%20Agents-yellow) | [Data Science Specialized Advanced Analytics Architecture](projects/Day_084_DS_Specialized_DS_Model_Run84) | `Data Science`, `Predictive Analytics`, `Machine Learning` | ✅ Completed |
@@ -177,4 +178,4 @@ python automation/runner.py --generate --execute --push
 python automation/runner.py --status
 ```
 
-*Last synchronized: `2026-12-27 13:49:55 UTC`*
+*Last synchronized: `2026-12-28 00:15:18 UTC`*
